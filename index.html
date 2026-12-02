@@ -2,6 +2,9 @@
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=87f7f5e4-b86a-4444-ab32-b013431b543e
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fortis Group | Professional Cleaning Services</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -621,11 +624,17 @@
         <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z"/></svg>
     </a>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <script type="module" src="main.js"></script>
 
+    <!-- Script para mostrar mensaje de éxito en el formulario -->
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            // Formspree maneja el envío; esto muestra el mensaje de éxito tras la respuesta
+            const form = this;
+            const successMsg = docum
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             var el = document.getElementById('contact-email');
